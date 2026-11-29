@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "cards": [
     {
       "id": "A1-01",
@@ -1176,6 +1176,36 @@
       "unit": "B1",
       "front": "What is a reprisal attack?",
       "back": "A revenge attack on a group blamed for an earlier attack, often targeting civilians of the same ethnicity."
+    },
+    {
+      "id": "A2-14",
+      "unit": "A2",
+      "front": "Who is INEC chairman (November 2026)?",
+      "back": "Joash Amupitan."
+    },
+    {
+      "id": "A2-15",
+      "unit": "A2",
+      "front": "What is IPAC?",
+      "back": "The Inter-Party Advisory Council, which brings together Nigeria's registered political parties."
+    },
+    {
+      "id": "D3-12",
+      "unit": "D3",
+      "front": "What rotation deal did Netanyahu offer in November 2026?",
+      "back": "Gadi Eisenkot would be prime minister first, with Netanyahu as alternate prime minister."
+    },
+    {
+      "id": "D2-20",
+      "unit": "D2",
+      "front": "Which country's citizens were killed by a drone strike in Kuwait on 26 November 2026?",
+      "back": "Italy (two technicians). Italy and Kuwait blamed Iran, which denied it."
+    },
+    {
+      "id": "D1-14",
+      "unit": "D1",
+      "front": "What is Ukraine's 'Operation Bear Trap' (November 2026)?",
+      "back": "A Ukrainian counter-offensive in northern Kharkiv that Ukraine says retook about 200 sq km and 14 settlements."
     }
   ]
 }

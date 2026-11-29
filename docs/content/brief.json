@@ -1,7 +1,73 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "week": "Week of 23 November 2026",
   "stories": [
+    {
+      "id": "br-2026-11-28-ipac-violence",
+      "date": "2026-11-28",
+      "tag": "Nigeria",
+      "unit": "A2",
+      "title": "IPAC says about 140 killed in election-related violence",
+      "body": "The Director-General of the Inter-Party Advisory Council (IPAC), Chinedu Obi, said about 140 people have died in election-related violence across 26 states ahead of the 2027 elections. He spoke in Abuja at the launch of an electoral violence prevention campaign run by the National Counter Terrorism Centre under the Office of the National Security Adviser. The period covered was not stated, so the figure is unverified. INEC has listed political attacks in nine states, including Lagos, Edo, Delta and Benue.",
+      "why": "Election violence is a growing internal security threat before the January 2027 polls.",
+      "source": {
+        "name": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html"
+      },
+      "cards": [
+        {
+          "front": "Which body under the Office of the NSA launched an electoral violence prevention campaign in November 2026?",
+          "back": "The National Counter Terrorism Centre (NCTC)."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-11-28-netanyahu-rotation",
+      "date": "2026-11-28",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Netanyahu offers Eisenkot a rotating premiership",
+      "body": "Caretaker Prime Minister Benjamin Netanyahu proposed a rotation deal in which Gadi Eisenkot would serve first as prime minister, with Netanyahu as alternate. Eisenkot invited Netanyahu's team to immediate talks and gave Likud 24 hours to show it was serious. Neither bloc has a majority after the 27 October election: Netanyahu's has 53 of 120 seats and Eisenkot's likely partners 48. Eisenkot says he will announce a government by the 6 December deadline.",
+      "why": "Who leads Israel will shape the Gaza ceasefire and the war with Iran.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+      },
+      "cards": [
+        {
+          "front": "What is Gadi Eisenkot's deadline to form Israel's government?",
+          "back": "6 December 2026 (a 14-day extension is possible, but he says he will not use it)."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-11-27-ukraine-bear-trap",
+      "date": "2026-11-27",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "Ukraine says 'Operation Bear Trap' has retaken 14 settlements",
+      "body": "Ukraine says its Operation Bear Trap in northern Kharkiv has retaken about 200 square kilometres and 14 settlements, though Russia still holds border villages including Vovchansk. The Wall Street Journal reported US land-for-peace proposals, including one in which Ukraine would give up the Donetsk 'fortress belt' in return for NATO membership. President Zelenskyy has rejected giving up that territory and said the US is moving in the direction Putin wants.",
+      "why": "Battlefield gains strengthen Ukraine's hand in talks over territory, the hardest issue in any peace deal.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-11-27-kuwait-italians",
+      "date": "2026-11-27",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "Two Italians killed in drone strike in Kuwait; Iran denies role",
+      "body": "Two Italian technicians working on air-defence equipment were killed when drones hit a military site in Kuwait on 26 November. Italy's Foreign Minister Antonio Tajani said the drones were of Iranian origin, and Kuwait also blamed Iran. Iran denied any involvement, called it a false flag and offered a joint investigation. Some analysts suggest an Iraqi armed group may be responsible. Who launched the drones is unconfirmed.",
+      "why": "Attacks on Gulf states hosting US forces risk widening the war and pulling in European countries.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+      },
+      "cards": []
+    },
     {
       "id": "br-2026-11-24-election-peace-pact",
       "date": "2026-11-24",
@@ -26,20 +92,6 @@
       ]
     },
     {
-      "id": "br-2026-11-24-putin-refineries",
-      "date": "2026-11-24",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Putin vows retaliation after Ukraine hits Russian oil refineries",
-      "body": "President Putin said Ukraine keeps attacking Russian refineries despite President Trump's request to stop, and that Russian retaliation is inevitable. Ukraine says it will stop hitting Russian energy targets only if Russia does the same. Industry sources told Reuters that Ukrainian drones have cut Russian refinery processing by 45 percent since late October; this is unconfirmed. Poland said three Russian missiles landed on its territory, and Ukraine said it sank a Russian corvette in a Libyan port with sea drones.",
-      "why": "Strikes on energy targets affect world fuel supply, and attacks spilling into NATO's Poland raise the risk of a wider war.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation"
-      },
-      "cards": []
-    },
-    {
       "id": "br-2026-11-23-iran-shadow-banking",
       "date": "2026-11-23",
       "tag": "Middle East",
@@ -55,44 +107,6 @@
         {
           "front": "What does Article 51 of the UN Charter cover?",
           "back": "The right of self-defence if a country is attacked."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-21-borgu",
-      "date": "2026-11-21",
-      "tag": "Nigeria",
-      "unit": "B1",
-      "title": "Attack in Niger State's Borgu LGA sparks deadly reprisals",
-      "body": "Suspected terrorists attacked Lumman-Ba'are and Gada-Oli communities in Borgu LGA, Niger State, at dawn on 21 November. Police confirmed about five deaths; local reports put the toll at 11 or more, including a village head and his family. Kambari militias then attacked Fulani residents and refugees in nearby villages including Wawa, where eyewitnesses counted about 20 bodies. The total death toll is unconfirmed.",
-      "why": "Revenge attacks along ethnic lines can turn a single terror raid into wider communal violence, a pattern seen across the North-central.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/headlines/927031-niger-village-attack-sparks-deadly-reprisals.html"
-      },
-      "cards": [
-        {
-          "front": "Which Niger State LGA saw a terror attack and reprisal killings on 21 November 2026?",
-          "back": "Borgu LGA (Lumman-Ba'are, Gada-Oli and Wawa)."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-20-kushner-guarantees",
-      "date": "2026-11-20",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Kushner says Russia is 'comfortable' with NATO-style guarantees for Ukraine",
-      "body": "At a Coalition of the Willing meeting in Berlin on 19 November, US envoy Jared Kushner said Russia is comfortable with post-war security guarantees for Ukraine modelled on NATO's Article 5, and that President Trump is open to the idea. President Putin has called NATO membership or NATO guarantees for Ukraine unacceptable. President Zelenskyy said there was no common understanding of what such guarantees would mean, and no details have been agreed.",
-      "why": "Security guarantees are the main condition Ukraine sets for any ceasefire deal.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/20/kushner-says-russia-ok-with-nato-like-security-pact-for-ukraine-is-it"
-      },
-      "cards": [
-        {
-          "front": "What is NATO's Article 5?",
-          "back": "The collective defence clause: an attack on one member is treated as an attack on all."
         }
       ]
     }

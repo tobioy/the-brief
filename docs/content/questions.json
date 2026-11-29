@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "questions": [
     {
       "id": "qA1-01",
@@ -2470,6 +2470,71 @@
       ],
       "a": 1,
       "x": "It is in Akko LGA; Governor Inuwa Yahaya ordered an investigation."
+    },
+    {
+      "id": "qA2-12",
+      "unit": "A2",
+      "q": "According to INEC, when is Nigeria's 2027 presidential election?",
+      "o": [
+        "16 January 2027",
+        "25 February 2027",
+        "6 February 2027",
+        "29 May 2027"
+      ],
+      "a": 0,
+      "x": "Governorship and state assembly elections follow on 6 February 2027."
+    },
+    {
+      "id": "qA2-13",
+      "unit": "A2",
+      "q": "Who is Nigeria's Inspector-General of Police (November 2026)?",
+      "o": [
+        "Kayode Egbetokun",
+        "Olatunji Disu",
+        "Usman Baba",
+        "Mohammed Adamu"
+      ],
+      "a": 1,
+      "x": "Disu met party leaders and INEC in November 2026 to warn against election violence."
+    },
+    {
+      "id": "qD3-11",
+      "unit": "D3",
+      "q": "By what date must Gadi Eisenkot form Israel's government?",
+      "o": [
+        "27 October 2026",
+        "6 December 2026",
+        "1 January 2027",
+        "29 May 2027"
+      ],
+      "a": 1,
+      "x": "He says he will not use the 14-day extension."
+    },
+    {
+      "id": "qD2-21",
+      "unit": "D2",
+      "q": "Which Article of the UN Charter did Iran cite in November 2026 when it vowed to counter the US blockade?",
+      "o": [
+        "Article 2",
+        "Article 5",
+        "Article 51",
+        "Article 99"
+      ],
+      "a": 2,
+      "x": "Article 51 covers the right of self-defence. Article 5 is NATO's collective defence clause, not the UN's."
+    },
+    {
+      "id": "qD1-13",
+      "unit": "D1",
+      "q": "In which Ukrainian region is 'Operation Bear Trap' taking place?",
+      "o": [
+        "Kherson",
+        "Donetsk",
+        "Kharkiv",
+        "Zaporizhzhia"
+      ],
+      "a": 2,
+      "x": "Ukraine says it retook about 200 sq km and 14 settlements in northern Kharkiv."
     }
   ]
 }
