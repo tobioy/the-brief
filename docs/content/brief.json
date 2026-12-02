@@ -1,7 +1,78 @@
 {
-  "updated": "2026-11-29",
-  "week": "Week of 23 November 2026",
+  "updated": "2026-12-02",
+  "week": "Week of 30 November 2026",
   "stories": [
+    {
+      "id": "br-2026-12-01-borgu-kainji",
+      "date": "2026-12-01",
+      "tag": "Nigeria",
+      "unit": "B1",
+      "title": "Dozens feared killed in new attacks in Niger State's Borgu LGA",
+      "body": "Gunmen on motorcycles attacked three communities in the Kainji area of Borgu LGA, Niger State, from the afternoon of 30 November into the next day, burning homes and farmland. A village leader told Reuters some victims were beheaded and about 200 houses were destroyed; the death toll is unconfirmed and police did not comment. It follows the 21 November attacks and reprisal killings in the same LGA. Governor Mohammed Bago has ordered an investigation.",
+      "why": "Borgu borders Kainji Lake National Park and Benin, and forests there are becoming a base for armed groups linking the North-west and the Sahel.",
+      "source": {
+        "name": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/north-central/929363-dozens-feared-killed-in-armed-attacks-on-three-communities.html"
+      },
+      "cards": [
+        {
+          "front": "Who is the Governor of Niger State (December 2026)?",
+          "back": "Mohammed Umaru Bago."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-01-eisenkot-bennett",
+      "date": "2026-12-01",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Eisenkot signs coalition deal with Bennett but is still short of a majority",
+      "body": "Gadi Eisenkot's Yashar party signed a coalition deal with Naftali Bennett's party and Yair Lapid, adding to pacts with Avigdor Lieberman's Yisrael Beiteinu and Yair Golan's Democrats. He is still short of the 61 seats needed in the 120-seat Knesset, and has ruled out relying on Arab-led parties and rejected a unity deal with Netanyahu. His deadline is 6 December, with a possible two-week extension. An analyst expects a minority government.",
+      "why": "A new Israeli government could change policy on Gaza and Iran.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+      },
+      "cards": [
+        {
+          "front": "How many seats are needed for a majority in Israel's Knesset?",
+          "back": "61 of 120."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-01-kyiv-strikes",
+      "date": "2026-12-01",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "Russian daytime missile strikes kill four in Kyiv",
+      "body": "A Russian daytime attack killed four people and wounded at least 20 in Kyiv, according to Mayor Vitali Klitschko. Ukraine's air force said, in preliminary data, that five Tu-160 bombers launched cruise missiles. Strikes also killed one person in Zaporizhzhia and injured at least 15 in Izyum. A day earlier, President Zelenskyy met NATO's top commander in Europe, US General Alexus Grynkewich, to discuss security guarantees.",
+      "why": "Continued strikes on cities show that talks have not slowed the fighting.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-11-30-iran-security-shakeup",
+      "date": "2026-11-30",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "Iran overhauls its security bodies under Mojtaba Khamenei",
+      "body": "Parliament Speaker Mohammad Bagher Ghalibaf said Supreme Leader Mojtaba Khamenei ordered an overhaul of the Ministry of Intelligence, which has had no permanent minister since Esmaeil Khatib was killed in March. Parliament approved the outline, but the Guardian Council must still approve it. Supreme National Security Council secretary Mohsen Rezaei has made a series of new appointments, according to state-linked media. An analyst says the changes help the Supreme Leader consolidate power.",
+      "why": "Who controls Iran's security bodies shapes whether it chooses talks or escalation with the US.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader"
+      },
+      "cards": [
+        {
+          "front": "Which Iranian body must approve laws passed by parliament?",
+          "back": "The Guardian Council."
+        }
+      ]
+    },
     {
       "id": "br-2026-11-28-ipac-violence",
       "date": "2026-11-28",
@@ -22,39 +93,6 @@
       ]
     },
     {
-      "id": "br-2026-11-28-netanyahu-rotation",
-      "date": "2026-11-28",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Netanyahu offers Eisenkot a rotating premiership",
-      "body": "Caretaker Prime Minister Benjamin Netanyahu proposed a rotation deal in which Gadi Eisenkot would serve first as prime minister, with Netanyahu as alternate. Eisenkot invited Netanyahu's team to immediate talks and gave Likud 24 hours to show it was serious. Neither bloc has a majority after the 27 October election: Netanyahu's has 53 of 120 seats and Eisenkot's likely partners 48. Eisenkot says he will announce a government by the 6 December deadline.",
-      "why": "Who leads Israel will shape the Gaza ceasefire and the war with Iran.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
-      },
-      "cards": [
-        {
-          "front": "What is Gadi Eisenkot's deadline to form Israel's government?",
-          "back": "6 December 2026 (a 14-day extension is possible, but he says he will not use it)."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-27-ukraine-bear-trap",
-      "date": "2026-11-27",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Ukraine says 'Operation Bear Trap' has retaken 14 settlements",
-      "body": "Ukraine says its Operation Bear Trap in northern Kharkiv has retaken about 200 square kilometres and 14 settlements, though Russia still holds border villages including Vovchansk. The Wall Street Journal reported US land-for-peace proposals, including one in which Ukraine would give up the Donetsk 'fortress belt' in return for NATO membership. President Zelenskyy has rejected giving up that territory and said the US is moving in the direction Putin wants.",
-      "why": "Battlefield gains strengthen Ukraine's hand in talks over territory, the hardest issue in any peace deal.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory"
-      },
-      "cards": []
-    },
-    {
       "id": "br-2026-11-27-kuwait-italians",
       "date": "2026-11-27",
       "tag": "Middle East",
@@ -67,48 +105,6 @@
         "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
       },
       "cards": []
-    },
-    {
-      "id": "br-2026-11-24-election-peace-pact",
-      "date": "2026-11-24",
-      "tag": "Nigeria",
-      "unit": "A2",
-      "title": "12 parties sign peace pact as IGP warns against election violence",
-      "body": "Inspector-General of Police Olatunji Disu warned parties and their supporters against violence ahead of the 2027 elections, at a meeting with INEC and party leaders in Abuja. Twelve parties signed a peace agreement to renounce violence and thuggery and to take election disputes to court. INEC chairman Joash Amupitan said presidential and National Assembly elections are set for 16 January 2027, and governorship and state assembly elections for 6 February 2027.",
-      "why": "Election dates and election security are likely exam and interview topics in the run-up to 2027.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/927764-2027-igp-warns-against-violence-12-parties-sign-peace-agreement.html"
-      },
-      "cards": [
-        {
-          "front": "When are Nigeria's 2027 presidential and National Assembly elections (INEC)?",
-          "back": "16 January 2027. Governorship and state assembly elections follow on 6 February 2027."
-        },
-        {
-          "front": "Who is Nigeria's Inspector-General of Police (November 2026)?",
-          "back": "Olatunji Disu."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-23-iran-shadow-banking",
-      "date": "2026-11-23",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "US sanctions Iran's 'shadow banking'; Iran calls the blockade aggression",
-      "body": "The US Treasury sanctioned more than two dozen Iranian exchange houses, front companies and staff it says help Iran move billions of dollars, which Treasury Secretary Scott Bessent called the last financial lifeline of the regime. Iran's Foreign Ministry spokesman Esmaeil Baghaei said the sanctions and naval blockade amount to military aggression and that Iran will use all available means to respond, citing Article 51 of the UN Charter. Iran says Hormuz could reopen within two days if the US lifts the blockade and sanctions.",
-      "why": "Sanctions and the blockade keep Iranian oil off the market, and the risk of new fighting keeps oil prices high.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks"
-      },
-      "cards": [
-        {
-          "front": "What does Article 51 of the UN Charter cover?",
-          "back": "The right of self-defence if a country is attacked."
-        }
-      ]
     }
   ]
 }
