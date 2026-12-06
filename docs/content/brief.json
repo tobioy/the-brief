@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "week": "Week of 30 November 2026",
   "stories": [
+    {
+      "id": "br-2026-12-05-plateau-barkin-ladi",
+      "date": "2026-12-05",
+      "tag": "Nigeria",
+      "unit": "B1",
+      "title": "Attacks on Plateau villages kill dozens; parties suspend campaigns",
+      "body": "Armed men attacked several villages in Barkin Ladi LGA, Plateau State, on 3 and 4 December. The Berom Youth Moulders Association put the toll at 62, including four security personnel, and said more than 1,000 homes and several churches were burnt; this is not an official count. The state government and police confirmed the attacks, and Governor Caleb Mutfwang ordered extra security. The APC and PDP suspended campaign activities in the state. The attackers' identity is unconfirmed.",
+      "why": "Plateau's long cycle of communal violence is a central North-central security problem, now overlapping with the 2027 election campaign.",
+      "source": {
+        "name": "Premium Times",
+        "url": "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
+      },
+      "cards": [
+        {
+          "front": "Who is the Governor of Plateau State (December 2026)?",
+          "back": "Caleb Mutfwang."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-05-f16-hormuz",
+      "date": "2026-12-05",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "US F-16 goes down near the Strait of Hormuz",
+      "body": "A US F-16 went down near the Strait of Hormuz on 4 December. US Central Command said the pilot ejected near the coast of Oman and was rescued in good condition, and that the cause is under investigation. Iran's military said a US F-16 shot it down by mistake, while a US official told CBS a surface-to-air missile was believed responsible. President Trump said it could have been hit or had a technical problem. The cause is unconfirmed.",
+      "why": "Incidents around Hormuz risk turning the stand-off back into open war, with effects on oil prices.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-05-gambia-election",
+      "date": "2026-12-05",
+      "tag": "Africa",
+      "unit": "C1",
+      "title": "The Gambia votes as Adama Barrow seeks a third term",
+      "body": "Voters in The Gambia went to the polls on 5 December, with more than 1.14 million registered. President Adama Barrow is seeking a third term against six challengers, including veteran opposition leader Ousainou Darboe and Isatou Touray, the first woman to run for president. The winner is the candidate with the most votes. Official results were expected on 6 December.",
+      "why": "The Gambia is an ECOWAS member, and peaceful elections there contrast with the coups in the Sahel.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+      },
+      "cards": [
+        {
+          "front": "Who is President of The Gambia (December 2026)?",
+          "back": "Adama Barrow, in office since 2017, sought a third term on 5 December 2026."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-04-netanyahu-exit",
+      "date": "2026-12-04",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Netanyahu may be leaving power after 19 years",
+      "body": "Coalition talks led by Gadi Eisenkot were continuing, and Al Jazeera reported it looks increasingly likely he will secure enough support to form a government, probably a minority one. Netanyahu, 77, has been prime minister for 19 years in total and remains caretaker. Naftali Bennett has said he rejects a government that depends on Arab-led parties. A new government had not been announced at the time of writing.",
+      "why": "A change of Israeli leader could shift policy on Gaza, Lebanon and Iran.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel"
+      },
+      "cards": []
+    },
     {
       "id": "br-2026-12-01-borgu-kainji",
       "date": "2026-12-01",
@@ -22,25 +88,6 @@
       ]
     },
     {
-      "id": "br-2026-12-01-eisenkot-bennett",
-      "date": "2026-12-01",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Eisenkot signs coalition deal with Bennett but is still short of a majority",
-      "body": "Gadi Eisenkot's Yashar party signed a coalition deal with Naftali Bennett's party and Yair Lapid, adding to pacts with Avigdor Lieberman's Yisrael Beiteinu and Yair Golan's Democrats. He is still short of the 61 seats needed in the 120-seat Knesset, and has ruled out relying on Arab-led parties and rejected a unity deal with Netanyahu. His deadline is 6 December, with a possible two-week extension. An analyst expects a minority government.",
-      "why": "A new Israeli government could change policy on Gaza and Iran.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
-      },
-      "cards": [
-        {
-          "front": "How many seats are needed for a majority in Israel's Knesset?",
-          "back": "61 of 120."
-        }
-      ]
-    },
-    {
       "id": "br-2026-12-01-kyiv-strikes",
       "date": "2026-12-01",
       "tag": "Europe",
@@ -51,58 +98,6 @@
       "source": {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-11-30-iran-security-shakeup",
-      "date": "2026-11-30",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "Iran overhauls its security bodies under Mojtaba Khamenei",
-      "body": "Parliament Speaker Mohammad Bagher Ghalibaf said Supreme Leader Mojtaba Khamenei ordered an overhaul of the Ministry of Intelligence, which has had no permanent minister since Esmaeil Khatib was killed in March. Parliament approved the outline, but the Guardian Council must still approve it. Supreme National Security Council secretary Mohsen Rezaei has made a series of new appointments, according to state-linked media. An analyst says the changes help the Supreme Leader consolidate power.",
-      "why": "Who controls Iran's security bodies shapes whether it chooses talks or escalation with the US.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader"
-      },
-      "cards": [
-        {
-          "front": "Which Iranian body must approve laws passed by parliament?",
-          "back": "The Guardian Council."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-28-ipac-violence",
-      "date": "2026-11-28",
-      "tag": "Nigeria",
-      "unit": "A2",
-      "title": "IPAC says about 140 killed in election-related violence",
-      "body": "The Director-General of the Inter-Party Advisory Council (IPAC), Chinedu Obi, said about 140 people have died in election-related violence across 26 states ahead of the 2027 elections. He spoke in Abuja at the launch of an electoral violence prevention campaign run by the National Counter Terrorism Centre under the Office of the National Security Adviser. The period covered was not stated, so the figure is unverified. INEC has listed political attacks in nine states, including Lagos, Edo, Delta and Benue.",
-      "why": "Election violence is a growing internal security threat before the January 2027 polls.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html"
-      },
-      "cards": [
-        {
-          "front": "Which body under the Office of the NSA launched an electoral violence prevention campaign in November 2026?",
-          "back": "The National Counter Terrorism Centre (NCTC)."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-11-27-kuwait-italians",
-      "date": "2026-11-27",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "Two Italians killed in drone strike in Kuwait; Iran denies role",
-      "body": "Two Italian technicians working on air-defence equipment were killed when drones hit a military site in Kuwait on 26 November. Italy's Foreign Minister Antonio Tajani said the drones were of Iranian origin, and Kuwait also blamed Iran. Iran denied any involvement, called it a false flag and offered a joint investigation. Some analysts suggest an Iraqi armed group may be responsible. Who launched the drones is unconfirmed.",
-      "why": "Attacks on Gulf states hosting US forces risk widening the war and pulling in European countries.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
       },
       "cards": []
     }

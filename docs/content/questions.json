@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "questions": [
     {
       "id": "qA1-01",
@@ -2535,6 +2535,58 @@
       ],
       "a": 2,
       "x": "Ukraine says it retook about 200 sq km and 14 settlements in northern Kharkiv."
+    },
+    {
+      "id": "qB1-16",
+      "unit": "B1",
+      "q": "Barkin Ladi LGA, where attacks killed dozens in December 2026, is in which state?",
+      "o": [
+        "Kaduna",
+        "Plateau",
+        "Benue",
+        "Nasarawa"
+      ],
+      "a": 1,
+      "x": "Governor Caleb Mutfwang ordered extra security after the attacks."
+    },
+    {
+      "id": "qC1-14",
+      "unit": "C1",
+      "q": "Who is the President of The Gambia, who sought a third term in December 2026?",
+      "o": [
+        "Yahya Jammeh",
+        "Adama Barrow",
+        "Ousainou Darboe",
+        "Macky Sall"
+      ],
+      "a": 1,
+      "x": "Barrow has been president since 2017. Darboe was his main challenger."
+    },
+    {
+      "id": "qD2-22",
+      "unit": "D2",
+      "q": "Near which country's coast was the pilot of a downed US F-16 rescued in December 2026?",
+      "o": [
+        "Iran",
+        "Oman",
+        "Qatar",
+        "Kuwait"
+      ],
+      "a": 1,
+      "x": "US Central Command said the pilot ejected near the coast of Oman."
+    },
+    {
+      "id": "qD3-12",
+      "unit": "D3",
+      "q": "How many seats are needed to form a majority in Israel's Knesset?",
+      "o": [
+        "51",
+        "61",
+        "71",
+        "120"
+      ],
+      "a": 1,
+      "x": "The Knesset has 120 seats, so a majority is 61."
     }
   ]
 }

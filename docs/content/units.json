@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "modules": [
     {
       "id": "A",
@@ -121,7 +121,7 @@
           ]
         },
         {
-          "h": "Who holds the key offices (checked 29 Nov 2026)",
+          "h": "Who holds the key offices (checked 6 Dec 2026)",
           "p": [
             "President: Bola Ahmed Tinubu (since 29 May 2023). Vice-President: Kashim Shettima. Senate President: Godswill Akpabio. Speaker of the House: Tajudeen Abbas. Chief Justice: Kudirat Kekere-Ekun.",
             "Minister of Foreign Affairs: Ambassador Bianca Odumegwu-Ojukwu (elevated in April 2026 after Yusuf Tuggar stepped down to contest the 2027 elections). Minister of Defence: General Christopher Musa (rtd), the former Chief of Defence Staff.",
@@ -548,7 +548,7 @@
             "Pakistan hosted the Islamabad Talks on 12–13 April 2026. They failed and the US imposed a naval blockade on Iran. Pakistan then brokered the Islamabad Memorandum on 17 June, which lifted both blockades, and a US–Iran ceasefire was announced on 28 June.",
             "The ceasefire collapsed on 8 July when Iran attacked commercial ships, and the blockades resumed.",
             "Since then Qatar has carried indirect talks, including in New York during the UN General Assembly in September 2026. Iran wants the Strait reopened, sanctions lifted, about $12 billion in frozen assets released and a ceasefire including Lebanon before nuclear talks. The US wants everything, including the nuclear programme, negotiated together. Oman and China have also played roles; China refused US calls to help reopen the Strait by force.",
-            "Where it stands now (as of 29 November 2026): the 'no war, no peace' stand-off is getting tenser. The US naval blockade remains, and on 23 November the US Treasury sanctioned Iran's 'shadow banking' network. Iran calls the blockade military aggression and says it will use all available means to respond. On 26 November a drone strike in Kuwait killed two Italian technicians; Italy and Kuwait blame Iran, which denies it. Fox News reported President Trump may order strikes after the new year if there is no deal."
+            "Where it stands now (as of 6 December 2026): the stand-off around Hormuz is intensifying. The US naval blockade and new sanctions on Iran's 'shadow banking' remain, and Iran calls them military aggression. A drone strike in Kuwait killed two Italians on 26 November, and a US F-16 went down near Hormuz on 4 December; in both cases who was responsible is unconfirmed. Iran says it wants a peaceful resolution, while Fox News reported President Trump may order strikes after the new year if there is no deal."
           ]
         },
         {
@@ -560,6 +560,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Al Jazeera: US F-16 aircraft downed near Hormuz: What happened and how? (5 Dec 2026)",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        },
         {
           "name": "Al Jazeera: US escalates sanctions on Iran, targets 'shadow banking' networks (23 Nov 2026)",
           "url": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks"
@@ -633,7 +637,7 @@
             "President Trump published a 20-point peace plan on 29 September 2025. A ceasefire took effect on 10 October 2025 and the living hostages were released on 13 October.",
             "On 17 November 2025 the UN Security Council passed Resolution 2803, endorsing a Board of Peace (chaired by Trump) to oversee Gaza's transition and an International Stabilization Force. A Palestinian technocratic committee, the National Committee for the Administration of Gaza, was set up to run daily affairs.",
             "In September 2026 the Board of Peace unveiled a $2.4 billion reconstruction plan, but violence continues: Israel reported 18 ceasefire violations between 15 and 29 September, and Palestinians are still being killed.",
-            "Where it stands now (as of 29 November 2026): the Gaza ceasefire holds in name, but Gaza's Health Ministry reports about 1,500 people killed since it began, and Israel controls nearly two-thirds of the Strip. Israel's 27 October election produced no majority: Netanyahu's bloc won 53 of 120 seats and Gadi Eisenkot's likely partners 48. President Herzog asked Eisenkot to form a government by 6 December, and Netanyahu, still caretaker prime minister, has offered a rotation deal with Eisenkot serving first."
+            "Where it stands now (as of 6 December 2026): the Gaza ceasefire holds in name, but Gaza's Health Ministry reports about 1,500 people killed since it began, and Israel controls nearly two-thirds of the Strip. After the 27 October election, Gadi Eisenkot was asked to form a government. He has deals with Bennett, Lapid, Lieberman and Golan but is short of 61 seats, and a minority government looks likely. Netanyahu remains caretaker prime minister."
           ]
         },
         {
@@ -644,6 +648,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Al Jazeera: Eisenkot inks deal with Bennett: Can he form a government now? (1 Dec 2026)",
+          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+        },
         {
           "name": "Al Jazeera: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot (28 Nov 2026)",
           "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"

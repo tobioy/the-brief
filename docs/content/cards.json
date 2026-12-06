@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "cards": [
     {
       "id": "A1-01",
@@ -1206,6 +1206,30 @@
       "unit": "D1",
       "front": "What is Ukraine's 'Operation Bear Trap' (November 2026)?",
       "back": "A Ukrainian counter-offensive in northern Kharkiv that Ukraine says retook about 200 sq km and 14 settlements."
+    },
+    {
+      "id": "B1-14",
+      "unit": "B1",
+      "front": "Which Plateau LGA saw attacks that killed dozens in December 2026?",
+      "back": "Barkin Ladi LGA (3 and 4 December)."
+    },
+    {
+      "id": "B1-15",
+      "unit": "B1",
+      "front": "Which Niger State LGA, bordering Benin and Kainji Lake, saw repeated attacks in late 2026?",
+      "back": "Borgu LGA."
+    },
+    {
+      "id": "D2-21",
+      "unit": "D2",
+      "front": "What happened near the Strait of Hormuz on 4 December 2026?",
+      "back": "A US F-16 went down; the pilot was rescued near Oman. The cause is unconfirmed."
+    },
+    {
+      "id": "D3-13",
+      "unit": "D3",
+      "front": "Who was Israel's caretaker prime minister in December 2026?",
+      "back": "Benjamin Netanyahu, while Gadi Eisenkot tried to form a government."
     }
   ]
 }
