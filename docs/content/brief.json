@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-06",
-  "week": "Week of 30 November 2026",
+  "updated": "2026-12-09",
+  "week": "Week of 7 December 2026",
   "stories": [
+    {
+      "id": "br-2026-12-08-plateau-survivors",
+      "date": "2026-12-08",
+      "tag": "Nigeria",
+      "unit": "B1",
+      "title": "Plateau toll rises above 70; survivors say soldiers did not come",
+      "body": "At least 72 people were killed, including five security personnel, and hundreds of houses burnt in attacks on communities in Barkin Ladi, Plateau State, the AP reported, citing the presidency. Several survivors said soldiers nearby did not respond to calls for help; one said troops told him they lacked orders and fuel. The Army did not answer these claims but said it had launched a special operation. President Tinubu ordered an investigation. The survivors' accounts are unconfirmed.",
+      "why": "Slow or absent responses to attacks weaken public trust, which security and intelligence work depends on.",
+      "source": {
+        "name": "AP (via ABC News)",
+        "url": "https://abcnews.com/International/wireStory/survivors-nigerias-plateau-attacks-soldiers-failed-gunmen-killed-138758813"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-08-eisenkot-government",
+      "date": "2026-12-08",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Eisenkot announces a government; Netanyahu vows to fight it",
+      "body": "Gadi Eisenkot said he had formed an emergency government just before his 6 December deadline. He must win a confidence vote in the Knesset by 14 December, and is reportedly negotiating with the ultra-Orthodox United Torah Judaism party over military service rules. Caretaker Prime Minister Benjamin Netanyahu called it a 'government of destruction and disaster', urged lawmakers to vote against it and said he would lead a vigorous opposition.",
+      "why": "If the vote passes, Netanyahu's long time in power ends, with possible effects on Gaza and Iran policy.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+      },
+      "cards": [
+        {
+          "front": "By what date must Eisenkot's government win a Knesset confidence vote?",
+          "back": "14 December 2026."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-08-ukraine-us-aid",
+      "date": "2026-12-08",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "Zelenskyy hopes US will not suspend aid amid budget row",
+      "body": "President Zelenskyy said he hopes the US will not suspend assistance to Ukraine, a day after President Trump threatened to sharply cut US foreign aid and military presence if Democrats in Congress block a new federal budget. US media reported that Defense Secretary Pete Hegseth has drafted a memo to halt support for Ukraine without a spending deal; this is unconfirmed. At a summit in Finland, a 25-member coalition pledged over 100 million euros for civilian shelters in Ukraine.",
+      "why": "US support is central to Ukraine's defence and its position in peace talks.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-08-iran-f16-friendly-fire",
+      "date": "2026-12-08",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "US says F-16 near Hormuz was hit by another US aircraft",
+      "body": "The US military said the F-16 that went down near the Strait of Hormuz on 4 December was hit by mistake by another US aircraft, amid Iranian missile and drone threats. The Saudi-led coalition said it intercepted a ballistic missile fired towards Riyadh on 7 December. Iran's Foreign Minister Abbas Araghchi called for a deal that ensures real peace, while saying Iran is more prepared than ever to fight back. The US has tightened sanctions and extended the blockade to Iran's land supply routes.",
+      "why": "Mistakes and near-misses around Hormuz show how easily the stand-off could escalate.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      },
+      "cards": [
+        {
+          "front": "What did the US military say downed its F-16 near Hormuz on 4 December 2026?",
+          "back": "Another US aircraft hit it by mistake (friendly fire)."
+        }
+      ]
+    },
     {
       "id": "br-2026-12-05-plateau-barkin-ladi",
       "date": "2026-12-05",
@@ -22,20 +88,6 @@
       ]
     },
     {
-      "id": "br-2026-12-05-f16-hormuz",
-      "date": "2026-12-05",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "US F-16 goes down near the Strait of Hormuz",
-      "body": "A US F-16 went down near the Strait of Hormuz on 4 December. US Central Command said the pilot ejected near the coast of Oman and was rescued in good condition, and that the cause is under investigation. Iran's military said a US F-16 shot it down by mistake, while a US official told CBS a surface-to-air missile was believed responsible. President Trump said it could have been hit or had a technical problem. The cause is unconfirmed.",
-      "why": "Incidents around Hormuz risk turning the stand-off back into open war, with effects on oil prices.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-      },
-      "cards": []
-    },
-    {
       "id": "br-2026-12-05-gambia-election",
       "date": "2026-12-05",
       "tag": "Africa",
@@ -53,53 +105,6 @@
           "back": "Adama Barrow, in office since 2017, sought a third term on 5 December 2026."
         }
       ]
-    },
-    {
-      "id": "br-2026-12-04-netanyahu-exit",
-      "date": "2026-12-04",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Netanyahu may be leaving power after 19 years",
-      "body": "Coalition talks led by Gadi Eisenkot were continuing, and Al Jazeera reported it looks increasingly likely he will secure enough support to form a government, probably a minority one. Netanyahu, 77, has been prime minister for 19 years in total and remains caretaker. Naftali Bennett has said he rejects a government that depends on Arab-led parties. A new government had not been announced at the time of writing.",
-      "why": "A change of Israeli leader could shift policy on Gaza, Lebanon and Iran.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-01-borgu-kainji",
-      "date": "2026-12-01",
-      "tag": "Nigeria",
-      "unit": "B1",
-      "title": "Dozens feared killed in new attacks in Niger State's Borgu LGA",
-      "body": "Gunmen on motorcycles attacked three communities in the Kainji area of Borgu LGA, Niger State, from the afternoon of 30 November into the next day, burning homes and farmland. A village leader told Reuters some victims were beheaded and about 200 houses were destroyed; the death toll is unconfirmed and police did not comment. It follows the 21 November attacks and reprisal killings in the same LGA. Governor Mohammed Bago has ordered an investigation.",
-      "why": "Borgu borders Kainji Lake National Park and Benin, and forests there are becoming a base for armed groups linking the North-west and the Sahel.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/regional/north-central/929363-dozens-feared-killed-in-armed-attacks-on-three-communities.html"
-      },
-      "cards": [
-        {
-          "front": "Who is the Governor of Niger State (December 2026)?",
-          "back": "Mohammed Umaru Bago."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-01-kyiv-strikes",
-      "date": "2026-12-01",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Russian daytime missile strikes kill four in Kyiv",
-      "body": "A Russian daytime attack killed four people and wounded at least 20 in Kyiv, according to Mayor Vitali Klitschko. Ukraine's air force said, in preliminary data, that five Tu-160 bombers launched cruise missiles. Strikes also killed one person in Zaporizhzhia and injured at least 15 in Izyum. A day earlier, President Zelenskyy met NATO's top commander in Europe, US General Alexus Grynkewich, to discuss security guarantees.",
-      "why": "Continued strikes on cities show that talks have not slowed the fighting.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
-      },
-      "cards": []
     }
   ]
 }
