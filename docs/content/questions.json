@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "questions": [
     {
       "id": "qA1-01",
@@ -2587,6 +2587,58 @@
       ],
       "a": 1,
       "x": "The Knesset has 120 seats, so a majority is 61."
+    },
+    {
+      "id": "qD3-13",
+      "unit": "D3",
+      "q": "Who replaced Benjamin Netanyahu as Israel's prime minister in December 2026?",
+      "o": [
+        "Naftali Bennett",
+        "Yair Lapid",
+        "Gadi Eisenkot",
+        "Benny Gantz"
+      ],
+      "a": 2,
+      "x": "Eisenkot, a former army chief, leads the Yashar party. Lapid became foreign minister."
+    },
+    {
+      "id": "qD1-14",
+      "unit": "D1",
+      "q": "Which holiday does the Russia–Ukraine truce of 6 to 8 January 2027 mark?",
+      "o": [
+        "Easter",
+        "Orthodox Christmas",
+        "Independence Day",
+        "Victory Day"
+      ],
+      "a": 1,
+      "x": "Orthodox Christmas falls on 7 January. A second truce covers New Year."
+    },
+    {
+      "id": "qD2-23",
+      "unit": "D2",
+      "q": "Which US law did the House invoke in its December 2026 vote on Iran?",
+      "o": [
+        "The Patriot Act",
+        "The War Powers Resolution",
+        "The Logan Act",
+        "The Neutrality Act"
+      ],
+      "a": 1,
+      "x": "The 1973 War Powers Resolution requires congressional approval to keep forces in hostilities."
+    },
+    {
+      "id": "qF2-08",
+      "unit": "F2",
+      "q": "Which Nigerian agency leads the fight against human trafficking?",
+      "o": [
+        "NDLEA",
+        "EFCC",
+        "NAPTIP",
+        "NIS"
+      ],
+      "a": 2,
+      "x": "The National Agency for the Prohibition of Trafficking in Persons, set up in 2003."
     }
   ]
 }

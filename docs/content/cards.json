@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "cards": [
     {
       "id": "A1-01",
@@ -1230,6 +1230,30 @@
       "unit": "D3",
       "front": "Who was Israel's caretaker prime minister in December 2026?",
       "back": "Benjamin Netanyahu, while Gadi Eisenkot tried to form a government."
+    },
+    {
+      "id": "D3-14",
+      "unit": "D3",
+      "front": "Which party does Israeli Prime Minister Gadi Eisenkot lead?",
+      "back": "Yashar, a centrist party he formed before the October 2026 election."
+    },
+    {
+      "id": "D1-15",
+      "unit": "D1",
+      "front": "How many prisoners are in the Russia–Ukraine swap agreed in Abu Dhabi (November 2026)?",
+      "back": "3,404 in total, 1,702 from each side."
+    },
+    {
+      "id": "D2-22",
+      "unit": "D2",
+      "front": "By what margin did the US House vote to end hostilities against Iran on 10 December 2026?",
+      "back": "213 to 208, with four Republicans joining Democrats."
+    },
+    {
+      "id": "F2-09",
+      "unit": "F2",
+      "front": "Which court in Jos convicted a pastor of child trafficking in December 2026?",
+      "back": "The National Industrial Court, which sentenced him to two years and a N250,000 fine."
     }
   ]
 }
