@@ -1,48 +1,72 @@
 {
-  "updated": "2026-12-13",
-  "week": "Week of 7 December 2026",
+  "updated": "2026-12-16",
+  "week": "Week of 14 December 2026",
   "stories": [
     {
-      "id": "br-2026-12-12-ukraine-holiday-truce",
-      "date": "2026-12-12",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Russia and Ukraine agree two holiday ceasefires",
-      "body": "After separate calls with President Trump, Russia and Ukraine agreed to pause fighting from 31 December to 2 January and from 6 to 8 January, around New Year and Orthodox Christmas. A third pause over 24 to 26 December was discussed but not confirmed. A prisoner swap of 3,404 people agreed in Abu Dhabi was tentatively set for 15 and 16 December. President Zelenskyy said he wants more than a pause, while Putin said earlier in the week that taking the rest of Donetsk remains a priority.",
-      "why": "Short truces can build trust for a longer ceasefire, but both sides' territorial demands remain far apart.",
+      "id": "br-2026-12-15-inflation-nov",
+      "date": "2026-12-15",
+      "tag": "Economy",
+      "unit": "E1",
+      "title": "Inflation falls to 13.92 percent in November",
+      "body": "The National Bureau of Statistics said headline inflation fell to 13.92 percent in November 2026, from 14.06 percent in October. Food inflation fell to 17.94 percent, but core inflation, which excludes farm produce and energy, rose to 11.49 percent from 10.78 percent. Month on month, prices rose 1.10 percent, up from 0.43 percent in October. Urban inflation was 14.79 percent and rural inflation 11.84 percent.",
+      "why": "The latest inflation figure, and the difference between headline and core inflation, are common economy questions.",
       "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        "name": "Premium Times",
+        "url": "https://www.premiumtimesng.com/business/business-news/932750-nigerias-inflation-falls-to-13-92-in-november-nbs.html"
       },
       "cards": [
         {
-          "front": "When are the Russia–Ukraine holiday ceasefires agreed in December 2026?",
-          "back": "31 December to 2 January, and 6 to 8 January (Orthodox Christmas is 7 January)."
+          "front": "What was Nigeria's headline inflation in November 2026 (NBS)?",
+          "back": "13.92 percent, down from 14.06 percent in October."
         }
       ]
     },
     {
-      "id": "br-2026-12-11-eisenkot-pm",
-      "date": "2026-12-11",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Eisenkot replaces Netanyahu as Israel's prime minister",
-      "body": "Israel's parliament approved a government led by Gadi Eisenkot, the Yashar party leader and a former army chief, ending Benjamin Netanyahu's time as prime minister. Al Jazeera described the coalition as fragile. Yair Lapid is the new foreign minister. President Trump, the EU and France welcomed the change; Hamas demanded that Israel respect the Gaza ceasefire, withdraw and let in aid.",
-      "why": "A new Israeli government may change policy on Gaza, Lebanon and the war with Iran.",
+      "id": "br-2026-12-15-prisoner-swap-belarus",
+      "date": "2026-12-15",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "Russia and Ukraine begin their largest prisoner swap of the war",
+      "body": "Russia and Ukraine exchanged 500 prisoners of war each in Belarus's Homel region, in the first stage of a swap mediated by the US and the United Arab Emirates. It comes from the November Abu Dhabi talks, and President Trump said the full deal covers 3,404 prisoners. Russia said it would observe three 48-hour pauses over Christmas and New Year, which Ukraine supports. Talks on a full peace settlement have stalled.",
+      "why": "Prisoner swaps and short truces are the main signs of progress while the wider peace talks are stuck.",
       "source": {
         "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+        "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-15-nyala-strike",
+      "date": "2026-12-15",
+      "tag": "Africa",
+      "unit": "D4",
+      "title": "Sudan's army bombs RSF headquarters in Nyala",
+      "body": "Sudan's army bombed the headquarters of the paramilitary Rapid Support Forces (RSF) in Nyala, South Darfur, on 14 December. An unnamed army source said at least 150 RSF fighters training for deployment to Kordofan and Blue Nile were killed; this is unconfirmed and the RSF did not comment. Eight Arab and Islamic countries expressed deep concern at the escalation. The war, which began in April 2023, has killed tens of thousands and displaced about 13 million people, according to the UN.",
+      "why": "Sudan is the world's largest displacement crisis and a source of arms and fighters across the Sahel.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
       },
       "cards": [
         {
-          "front": "Who became Israel's prime minister in December 2026?",
-          "back": "Gadi Eisenkot (Yashar party), a former army chief, replacing Benjamin Netanyahu."
-        },
-        {
-          "front": "Who is Israel's foreign minister in Eisenkot's government?",
-          "back": "Yair Lapid."
+          "front": "Which Darfur city is the RSF's de facto capital?",
+          "back": "Nyala, in South Darfur."
         }
       ]
+    },
+    {
+      "id": "br-2026-12-15-israel-protests",
+      "date": "2026-12-15",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Netanyahu supporters protest against Israel's new government",
+      "body": "More than 40 right-wing protesters were arrested in Tel Aviv after clashes with police following the Knesset vote that made Gadi Eisenkot prime minister. Some protesters attacked Palestinian citizens of Israel and surrounded the home of Ra'am party leader Mansour Abbas. Eisenkot's coalition formally holds 54 of 120 seats, so it depends on support or abstention from Arab-led parties. Likud remains the largest party in the Knesset.",
+      "why": "A fragile minority government may struggle to change policy on Gaza and Iran.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot"
+      },
+      "cards": []
     },
     {
       "id": "br-2026-12-11-house-iran-vote",
@@ -76,39 +100,6 @@
         "url": "https://www.premiumtimesng.com/news/top-news/931854-court-sentences-pastor-to-two-years-for-trafficking-seven-children.html"
       },
       "cards": []
-    },
-    {
-      "id": "br-2026-12-08-plateau-survivors",
-      "date": "2026-12-08",
-      "tag": "Nigeria",
-      "unit": "B1",
-      "title": "Plateau toll rises above 70; survivors say soldiers did not come",
-      "body": "At least 72 people were killed, including five security personnel, and hundreds of houses burnt in attacks on communities in Barkin Ladi, Plateau State, the AP reported, citing the presidency. Several survivors said soldiers nearby did not respond to calls for help; one said troops told him they had not been mobilised and lacked fuel. The Army did not answer these claims but said it had launched a special operation. President Tinubu ordered an investigation. The survivors' accounts are unconfirmed.",
-      "why": "Slow or absent responses to attacks weaken public trust, which security and intelligence work depends on.",
-      "source": {
-        "name": "AP (via ABC News)",
-        "url": "https://abcnews.com/International/wireStory/survivors-nigerias-plateau-attacks-soldiers-failed-gunmen-killed-138758813"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-08-iran-f16-friendly-fire",
-      "date": "2026-12-08",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "US says F-16 near Hormuz was hit by another US aircraft",
-      "body": "The US military said the F-16 that went down near the Strait of Hormuz on 4 December was hit by mistake by another US aircraft, amid Iranian missile and drone threats. The Saudi-led coalition said it intercepted a ballistic missile fired towards Riyadh on 7 December. Iran's Foreign Minister Abbas Araghchi called for a deal that ensures real peace, while saying Iran is more prepared than ever to fight back. The US has tightened sanctions and extended the blockade to Iran's land supply routes.",
-      "why": "Mistakes and near-misses around Hormuz show how easily the stand-off could escalate.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-      },
-      "cards": [
-        {
-          "front": "What did the US military say downed its F-16 near Hormuz on 4 December 2026?",
-          "back": "Another US aircraft hit it by mistake (friendly fire)."
-        }
-      ]
     }
   ]
 }
