@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "modules": [
     {
       "id": "A",
@@ -121,7 +121,7 @@
           ]
         },
         {
-          "h": "Who holds the key offices (checked 13 Dec 2026)",
+          "h": "Who holds the key offices (checked 20 Dec 2026)",
           "p": [
             "President: Bola Ahmed Tinubu (since 29 May 2023). Vice-President: Kashim Shettima. Senate President: Godswill Akpabio. Speaker of the House: Tajudeen Abbas. Chief Justice: Kudirat Kekere-Ekun.",
             "Minister of Foreign Affairs: Ambassador Bianca Odumegwu-Ojukwu (elevated in April 2026 after Yusuf Tuggar stepped down to contest the 2027 elections). Minister of Defence: General Christopher Musa (rtd), the former Chief of Defence Staff.",
@@ -413,7 +413,7 @@
           "p": [
             "On 16 September 2023 Mali, Burkina Faso and Niger signed the Liptako-Gourma Charter, a mutual defence pact creating the Alliance of Sahel States. In January 2024 they announced they were leaving ECOWAS. In July 2024 they formed a confederation. Their exit from ECOWAS took effect on 29 January 2025.",
             "The AES has announced a joint military force and moved closer to Russia. Russia's Africa Corps replaced the Wagner group in Mali in 2025. French troops left all three countries by the end of 2023, and US forces left Niger in 2024. In September 2025 the three states said they would leave the International Criminal Court.",
-            "Where it stands now (as of October 2026): on 17 October 2026 ECOWAS and AES ministers met in Dakar, Senegal, for their first talks since the split. They agreed to set up joint working groups to draft a cooperation framework based on good neighbourliness and respect for sovereignty. Rejoining ECOWAS was not on the agenda, and no timeline was set."
+            "Where it stands now (as of 20 December 2026): ECOWAS and AES ministers first met in Dakar on 17 October 2026 and agreed to set up joint working groups on cooperation, but rejoining ECOWAS is not on the agenda. In December 2026 Niger's military government ordered its Mahamid Arab minority to leave, accusing them of supporting jihadists; nearly 13,000 people crossed into Yobe State, raising border-security concerns for Nigeria."
           ]
         },
         {
@@ -427,6 +427,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "AP via WSOC-TV: Thousands of Arab nomads expelled by Niger flee to Nigeria (16 Dec 2026)",
+          "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+        },
         {
           "name": "BusinessDay: Mali, Burkina Faso, Niger open talks with ECOWAS (20 Oct 2026)",
           "url": "https://businessday.ng/politics/article/mali-burkina-faso-niger-open-talks-to-rejoin-ecowas-after-nearly-21-month-split/"
@@ -552,7 +556,7 @@
             "Pakistan hosted the Islamabad Talks on 12–13 April 2026. They failed and the US imposed a naval blockade on Iran. Pakistan then brokered the Islamabad Memorandum on 17 June, which lifted both blockades, and a US–Iran ceasefire was announced on 28 June.",
             "The ceasefire collapsed on 8 July when Iran attacked commercial ships, and the blockades resumed.",
             "Since then Qatar has carried indirect talks, including in New York during the UN General Assembly in September 2026. Iran wants the Strait reopened, sanctions lifted, about $12 billion in frozen assets released and a ceasefire including Lebanon before nuclear talks. The US wants everything, including the nuclear programme, negotiated together. Oman and China have also played roles; China refused US calls to help reopen the Strait by force.",
-            "Where it stands now (as of 13 December 2026): the stand-off around Hormuz continues. The US blockade, now extended to Iran's land supply routes, and sanctions remain; the US said an F-16 lost near Hormuz on 4 December was hit by another US aircraft. Iran says it wants a deal that ensures real peace but is ready to fight. On 10 December the US House voted 213 to 208 to direct an end to hostilities against Iran, though the White House opposes it and Democrats take control of Congress on 3 January."
+            "Where it stands now (as of 20 December 2026): the war is being fought mainly at sea. The US blockade and sanctions remain, while Iran's Revolutionary Guard has stepped up attacks on tankers and ship-to-ship transfers, with at least eight tankers hit in one day in mid-December. Traffic through Hormuz is about 80 percent below pre-war levels. Iran is demanding compensation from Gulf states that host US forces. The US House voted on 10 December to direct an end to hostilities, but the White House opposes it."
           ]
         },
         {
@@ -564,6 +568,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Al Jazeera: Iran targets ship-to-ship transfers (19 Dec 2026)",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
         {
           "name": "Al Jazeera: US House votes again to end war on Iran (11 Dec 2026)",
           "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
@@ -759,7 +767,7 @@
             "Nigeria depends heavily on oil for government revenue and foreign exchange. It is a member of OPEC (since 1971).",
             "Since May 2023 the government removed the petrol subsidy and let the naira float, which caused a sharp rise in prices. The Dangote refinery (650,000 barrels a day, near Lagos) began production in 2024 and reduces dependence on imported fuel. New tax reform laws signed in 2025 took effect in 2026.",
             "In October 2025 Nigeria was removed from the FATF “grey list” for money-laundering monitoring. In January 2025 it became a BRICS partner country. It is part of the African Continental Free Trade Area (AfCFTA), which began trading in January 2021.",
-            "Inflation (as of November 2026): the National Bureau of Statistics put headline inflation at 14.63 percent in September 2026, down from 15.39 percent in August. Food inflation was 19.59 percent and core inflation 12.95 percent. Inflation peaked above 30 percent in 2024 after the subsidy removal and naira float."
+            "Inflation (as of December 2026): the National Bureau of Statistics put headline inflation at 13.92 percent in November 2026, down from 14.06 percent in October. Food inflation was 17.94 percent, but core inflation rose to 11.49 percent. Inflation peaked above 30 percent in 2024 after the subsidy removal and naira float."
           ]
         },
         {
@@ -786,6 +794,10 @@
         {
           "name": "Premium Times: Nigeria's inflation eases to 14.63% in September (15 Oct 2026)",
           "url": "https://www.premiumtimesng.com/business/business-news/917357-nigerias-inflation-eases-to-14-63-in-september.html"
+        },
+        {
+          "name": "Premium Times: Nigeria's inflation falls to 13.92% in November (15 Dec 2026)",
+          "url": "https://www.premiumtimesng.com/business/business-news/932750-nigerias-inflation-falls-to-13-92-in-november-nbs.html"
         }
       ]
     },
@@ -820,7 +832,8 @@
           "h": "How Nigeria responds",
           "p": [
             "Military operations (such as Operation Hadin Kai in the North-east), intelligence-led arrests, cutting off terrorist financing through the Nigerian Financial Intelligence Unit (NFIU), and de-radicalisation through Operation Safe Corridor.",
-            "Nigeria adopted a Policy Framework and National Action Plan for Preventing and Countering Violent Extremism in 2017, which stresses community engagement, education and good governance alongside force."
+            "Nigeria adopted a Policy Framework and National Action Plan for Preventing and Countering Violent Extremism in 2017, which stresses community engagement, education and good governance alongside force.",
+            "Scale (ACLED 2026 Conflict Index): Nigeria ranked second of 156 countries, behind Ukraine. Between December 2025 and November 2026 ACLED recorded 7,637 violent events and 15,402 conflict deaths in Nigeria, with 14 active armed groups."
           ]
         }
       ],
@@ -836,6 +849,10 @@
         {
           "name": "Premium Times: Nigerian forces kill terrorist leader in operation aided by UK (5 Oct 2026)",
           "url": "https://www.premiumtimesng.com/news/headlines/914612-nigerian-forces-kill-terrorist-leader-in-operation-aided-by-uk.html"
+        },
+        {
+          "name": "Premium Times: Nigeria ranks as world's second deadliest country, ACLED report (14 Dec 2026)",
+          "url": "https://www.premiumtimesng.com/news/headlines/932355-nigeria-ranks-as-worlds-second-deadliest-country-as-jihadist-violence-banditry-persist-report.html"
         }
       ]
     },

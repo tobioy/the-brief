@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "cards": [
     {
       "id": "A1-01",
@@ -1254,6 +1254,30 @@
       "unit": "F2",
       "front": "Which court in Jos convicted a pastor of child trafficking in December 2026?",
       "back": "The National Industrial Court, which sentenced him to two years and a N250,000 fine."
+    },
+    {
+      "id": "E1-13",
+      "unit": "E1",
+      "front": "What was Nigeria's core inflation in November 2026?",
+      "back": "11.49 percent, up from 10.78 percent in October."
+    },
+    {
+      "id": "F1-09",
+      "unit": "F1",
+      "front": "What does ACLED stand for?",
+      "back": "Armed Conflict Location and Event Data, an organisation that records political violence and protests worldwide."
+    },
+    {
+      "id": "C1-14",
+      "unit": "C1",
+      "front": "Which minority group did Niger order to leave the country in December 2026?",
+      "back": "The Mahamid Arabs, accused by Niger's government of supporting jihadists."
+    },
+    {
+      "id": "D2-23",
+      "unit": "D2",
+      "front": "Roughly how far below pre-war levels was Hormuz traffic in mid-December 2026?",
+      "back": "About 80 percent below (UKMTO verified 174 transits in a week)."
     }
   ]
 }

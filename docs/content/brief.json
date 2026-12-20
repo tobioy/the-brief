@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "week": "Week of 14 December 2026",
   "stories": [
+    {
+      "id": "br-2026-12-19-iran-tanker-attacks",
+      "date": "2026-12-19",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "Iran steps up pressure on Gulf tanker transfers",
+      "body": "Iran's Revolutionary Guard (IRGC) said it is taking stronger action against ship-to-ship oil transfers, which have let Gulf exports keep moving despite the war. It said two more tankers struck naval mines near Hormuz. Maritime security sources told Reuters at least eight tankers were hit within 24 hours, possibly the war's highest daily toll. Verified transits through Hormuz in the week to 16 December were about 80 percent below pre-war levels. The IRGC's claims are not independently verified.",
+      "why": "Attacks on Gulf shipping keep world oil supply tight, which affects fuel prices and Nigeria's oil revenue.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+      },
+      "cards": [
+        {
+          "front": "What is a ship-to-ship (STS) transfer?",
+          "back": "Moving cargo such as crude oil from one vessel to another at sea, often used to get around blockades or sanctions."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-16-mahamid-expulsion",
+      "date": "2026-12-16",
+      "tag": "Africa",
+      "unit": "C1",
+      "title": "Nearly 13,000 arrive in Yobe after Niger expels Mahamid Arabs",
+      "body": "Niger's military government ordered its Mahamid Arab minority to leave by the end of the year, accusing them of supporting jihadists. Yobe State's Deputy Governor said nearly 13,000 people from Niger had arrived by 14 December, most in Geidam near the border. Human Rights Watch said the expulsion breaks Niger's human rights obligations. An analyst warned that criminal groups could exploit gaps in border monitoring.",
+      "why": "Mass movement across the Niger border tests Nigeria's border security and its relations with the AES states.",
+      "source": {
+        "name": "AP (via WSOC-TV)",
+        "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+      },
+      "cards": [
+        {
+          "front": "Which Nigerian state received people expelled from Niger in December 2026?",
+          "back": "Yobe State, mostly in Geidam LGA near the border."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-14-acled-index",
+      "date": "2026-12-14",
+      "tag": "Nigeria",
+      "unit": "F1",
+      "title": "ACLED ranks Nigeria second on its 2026 Conflict Index",
+      "body": "The Armed Conflict Location and Event Data project (ACLED) ranked Nigeria second of 156 countries on its 2026 Conflict Index, behind Ukraine, its highest position yet. From December 2025 to November 2026 it recorded 7,637 violent events in Nigeria, up 10.6 percent, and 15,402 conflict deaths, down 3.2 percent. About 45 percent of Nigerians live within 5 km of a violent incident. ACLED counted 14 active armed groups, including Boko Haram, ISWAP, JNIM and Lakurawa.",
+      "why": "International rankings shape how the world sees Nigeria's security, and the figures are useful in essays and interviews.",
+      "source": {
+        "name": "Premium Times",
+        "url": "https://www.premiumtimesng.com/news/headlines/932355-nigeria-ranks-as-worlds-second-deadliest-country-as-jihadist-violence-banditry-persist-report.html"
+      },
+      "cards": [
+        {
+          "front": "Where did Nigeria rank on ACLED's 2026 Conflict Index?",
+          "back": "Second of 156 countries, behind Ukraine."
+        }
+      ]
+    },
     {
       "id": "br-2026-12-15-inflation-nov",
       "date": "2026-12-15",
@@ -32,72 +89,6 @@
       "source": {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-15-nyala-strike",
-      "date": "2026-12-15",
-      "tag": "Africa",
-      "unit": "D4",
-      "title": "Sudan's army bombs RSF headquarters in Nyala",
-      "body": "Sudan's army bombed the headquarters of the paramilitary Rapid Support Forces (RSF) in Nyala, South Darfur, on 14 December. An unnamed army source said at least 150 RSF fighters training for deployment to Kordofan and Blue Nile were killed; this is unconfirmed and the RSF did not comment. Eight Arab and Islamic countries expressed deep concern at the escalation. The war, which began in April 2023, has killed tens of thousands and displaced about 13 million people, according to the UN.",
-      "why": "Sudan is the world's largest displacement crisis and a source of arms and fighters across the Sahel.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
-      },
-      "cards": [
-        {
-          "front": "Which Darfur city is the RSF's de facto capital?",
-          "back": "Nyala, in South Darfur."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-15-israel-protests",
-      "date": "2026-12-15",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Netanyahu supporters protest against Israel's new government",
-      "body": "More than 40 right-wing protesters were arrested in Tel Aviv after clashes with police following the Knesset vote that made Gadi Eisenkot prime minister. Some protesters attacked Palestinian citizens of Israel and surrounded the home of Ra'am party leader Mansour Abbas. Eisenkot's coalition formally holds 54 of 120 seats, so it depends on support or abstention from Arab-led parties. Likud remains the largest party in the Knesset.",
-      "why": "A fragile minority government may struggle to change policy on Gaza and Iran.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-11-house-iran-vote",
-      "date": "2026-12-11",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "US House votes again to end the war on Iran",
-      "body": "The US House of Representatives voted 213 to 208 for a resolution, under the 1973 War Powers Resolution, directing US forces to stop hostilities against Iran without approval from Congress. Four Republicans joined Democrats. It sets no deadline and does not cut funding, and the White House opposes it. A similar resolution passed both chambers in June, but US operations continued. Democrats take control of both houses on 3 January.",
-      "why": "Congress's power over war and money could limit how long the US keeps up the blockade and strikes.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
-      },
-      "cards": [
-        {
-          "front": "What is the US War Powers Resolution (1973)?",
-          "back": "A law requiring the president to get Congress's approval to keep US forces in hostilities."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-11-jos-trafficking",
-      "date": "2026-12-11",
-      "tag": "Nigeria",
-      "unit": "F2",
-      "title": "Court jails Plateau pastor for trafficking children",
-      "body": "The National Industrial Court in Jos sentenced Pastor Dayo Bernard to two years in prison and a N250,000 fine for human trafficking. The court found he recruited children from Plateau LGAs and passed them to others for money; 13 children were recovered during the investigation. He was acquitted of other charges, and the court rejected claims of organ harvesting and forced labour for lack of evidence. A copy of the judgment was sent to NAPTIP.",
-      "why": "Child trafficking inside Nigeria is a common topic under organised crime, and NAPTIP is the lead agency.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/top-news/931854-court-sentences-pastor-to-two-years-for-trafficking-seven-children.html"
       },
       "cards": []
     }

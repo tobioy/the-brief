@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "questions": [
     {
       "id": "qA1-01",
@@ -2639,6 +2639,58 @@
       ],
       "a": 2,
       "x": "The National Agency for the Prohibition of Trafficking in Persons, set up in 2003."
+    },
+    {
+      "id": "qE1-14",
+      "unit": "E1",
+      "q": "What was Nigeria's headline inflation rate in November 2026, according to the NBS?",
+      "o": [
+        "11.49%",
+        "13.92%",
+        "14.06%",
+        "17.94%"
+      ],
+      "a": 1,
+      "x": "Down from 14.06% in October. 17.94% was food inflation and 11.49% core."
+    },
+    {
+      "id": "qF1-10",
+      "unit": "F1",
+      "q": "Which country ranked first on ACLED's 2026 Conflict Index, ahead of Nigeria?",
+      "o": [
+        "Sudan",
+        "Ukraine",
+        "Myanmar",
+        "Syria"
+      ],
+      "a": 1,
+      "x": "Nigeria ranked second of 156 countries, its highest position yet."
+    },
+    {
+      "id": "qC1-15",
+      "unit": "C1",
+      "q": "Where did most people expelled from Niger arrive in December 2026?",
+      "o": [
+        "Sokoto",
+        "Katsina",
+        "Geidam, Yobe State",
+        "Maiduguri, Borno State"
+      ],
+      "a": 2,
+      "x": "Yobe's Deputy Governor said nearly 13,000 had arrived by 14 December."
+    },
+    {
+      "id": "qD2-24",
+      "unit": "D2",
+      "q": "Which Iranian force has claimed attacks on tankers in the Gulf in late 2026?",
+      "o": [
+        "Basij",
+        "Quds Force",
+        "IRGC (Revolutionary Guard)",
+        "Artesh (regular army)"
+      ],
+      "a": 2,
+      "x": "The IRGC says it is targeting ship-to-ship oil transfers."
     }
   ]
 }
