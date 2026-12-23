@@ -1,23 +1,70 @@
 {
-  "updated": "2026-12-20",
-  "week": "Week of 14 December 2026",
+  "updated": "2026-12-23",
+  "week": "Week of 21 December 2026",
   "stories": [
     {
-      "id": "br-2026-12-19-iran-tanker-attacks",
-      "date": "2026-12-19",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "Iran steps up pressure on Gulf tanker transfers",
-      "body": "Iran's Revolutionary Guard (IRGC) said it is taking stronger action against ship-to-ship oil transfers, which have let Gulf exports keep moving despite the war. It said two more tankers struck naval mines near Hormuz. Maritime security sources told Reuters at least eight tankers were hit within 24 hours, possibly the war's highest daily toll. Verified transits through Hormuz in the week to 16 December were about 80 percent below pre-war levels. The IRGC's claims are not independently verified.",
-      "why": "Attacks on Gulf shipping keep world oil supply tight, which affects fuel prices and Nigeria's oil revenue.",
+      "id": "br-2026-12-22-un-interim-chief",
+      "date": "2026-12-22",
+      "tag": "World",
+      "unit": "G1",
+      "title": "UN Security Council picks Catherine Pollard as interim Secretary-General",
+      "body": "The UN Security Council unanimously recommended Catherine Pollard, a Guyanese UN official, as interim Secretary-General from 1 January to 28 February 2027, after failing 11 times to agree on a permanent successor to Antonio Guterres. Guterres leaves office on 31 December. The 193-member General Assembly must still approve her. If it does, she will be the first woman to lead the UN. She cannot be chosen for the permanent post.",
+      "why": "Who leads the UN matters for Nigeria's diplomacy, peacekeeping and its push for UN Security Council reform.",
       "source": {
         "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
       },
       "cards": [
         {
-          "front": "What is a ship-to-ship (STS) transfer?",
-          "back": "Moving cargo such as crude oil from one vessel to another at sea, often used to get around blockades or sanctions."
+          "front": "Who was recommended as interim UN Secretary-General from 1 January 2027?",
+          "back": "Catherine Pollard of Guyana, pending General Assembly approval."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-22-iran-kuwait-patriot",
+      "date": "2026-12-22",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "Iran says it fired missiles at US Patriot site in Kuwait",
+      "body": "Iran's Revolutionary Guard said it fired missiles at a US Patriot air-defence site at Ali Al Salem Air Base in Kuwait, in response to what it called a failed US attack near Jask in southern Iran. Kuwait said its air defences intercepted missiles and drones and reported no damage or casualties. It is the fourth attack on Kuwait since mid-November. Iran's claim of a hit is unverified. Iran also closed government offices to save energy amid fuel shortages.",
+      "why": "Strikes on Gulf states that host US forces risk widening the war around Hormuz.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-22-eisenkot-trump-gaza",
+      "date": "2026-12-22",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Eisenkot meets Trump as Israeli strikes on Gaza continue",
+      "body": "Israeli Prime Minister Gadi Eisenkot was due to meet President Trump at Mar-a-Lago, Florida, on 22 December, with Hamas, Iran's enriched uranium and US military aid reportedly on the agenda. Gaza's Health Ministry said at least nine people were killed in the previous 24 hours and 1,817 since the October 2025 ceasefire began. Israeli media reported Eisenkot said Israel would not stop targeted strikes in Gaza.",
+      "why": "The new Israeli government's first moves show whether policy on Gaza and Iran will change.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-22-drc-sange",
+      "date": "2026-12-22",
+      "tag": "Africa",
+      "unit": "D4",
+      "title": "Kabila-led rebels reportedly seize town near Uvira in eastern DR Congo",
+      "body": "Local sources said fighters of the Front for the Refoundation of the Nation (FRN), a rebel movement led by former President Joseph Kabila that includes M23, took Sange, about 35 km north of Uvira in South Kivu. The provincial government denied it, and the claim is unconfirmed. Congo's army accuses Rwanda of sending troops and drones into South Kivu, which Rwanda denies. The UN says at least 156,000 people have fled in Uvira territory since 20 November.",
+      "why": "Eastern Congo's war shows how foreign-backed rebels can undermine peace deals, a lesson for regional security.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+      },
+      "cards": [
+        {
+          "front": "Which former DR Congo president leads the rebel FRN (formed October 2026)?",
+          "back": "Joseph Kabila. The movement includes the M23."
         }
       ]
     },
@@ -58,39 +105,6 @@
           "back": "Second of 156 countries, behind Ukraine."
         }
       ]
-    },
-    {
-      "id": "br-2026-12-15-inflation-nov",
-      "date": "2026-12-15",
-      "tag": "Economy",
-      "unit": "E1",
-      "title": "Inflation falls to 13.92 percent in November",
-      "body": "The National Bureau of Statistics said headline inflation fell to 13.92 percent in November 2026, from 14.06 percent in October. Food inflation fell to 17.94 percent, but core inflation, which excludes farm produce and energy, rose to 11.49 percent from 10.78 percent. Month on month, prices rose 1.10 percent, up from 0.43 percent in October. Urban inflation was 14.79 percent and rural inflation 11.84 percent.",
-      "why": "The latest inflation figure, and the difference between headline and core inflation, are common economy questions.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/business/business-news/932750-nigerias-inflation-falls-to-13-92-in-november-nbs.html"
-      },
-      "cards": [
-        {
-          "front": "What was Nigeria's headline inflation in November 2026 (NBS)?",
-          "back": "13.92 percent, down from 14.06 percent in October."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-15-prisoner-swap-belarus",
-      "date": "2026-12-15",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Russia and Ukraine begin their largest prisoner swap of the war",
-      "body": "Russia and Ukraine exchanged 500 prisoners of war each in Belarus's Homel region, in the first stage of a swap mediated by the US and the United Arab Emirates. It comes from the November Abu Dhabi talks, and President Trump said the full deal covers 3,404 prisoners. Russia said it would observe three 48-hour pauses over Christmas and New Year, which Ukraine supports. Talks on a full peace settlement have stalled.",
-      "why": "Prisoner swaps and short truces are the main signs of progress while the wider peace talks are stuck.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
-      },
-      "cards": []
     }
   ]
 }
