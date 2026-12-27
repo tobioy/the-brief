@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "week": "Week of 21 December 2026",
   "stories": [
+    {
+      "id": "br-2026-12-26-stampedes",
+      "date": "2026-12-26",
+      "tag": "Nigeria",
+      "unit": "E1",
+      "title": "Two Christmas food-handout stampedes kill dozens",
+      "body": "At least 20 women died in a crush at Government House in Bauchi on 26 December as crowds gathered for a food handout, according to Governor Bala Mohammed and police. A day earlier, 19 people died in a stampede at a Christmas charity event in Calabar. President Tinubu expressed regret. The AP linked the crowds to economic hardship after the subsidy removal and naira devaluation; a World Bank report this year said 139 million Nigerians are poor or vulnerable to poverty.",
+      "why": "Deadly crowds at food handouts show how economic hardship can become a public-safety and security problem.",
+      "source": {
+        "name": "AP (via PBS)",
+        "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution"
+      },
+      "cards": [
+        {
+          "front": "How many Nigerians did a 2026 World Bank report say were poor or vulnerable to poverty?",
+          "back": "About 139 million."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-26-kyiv-after-truce",
+      "date": "2026-12-26",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "Russian missiles hit Kyiv as Christmas truce ends",
+      "body": "Russian ballistic missiles struck Kyiv about an hour after a 48-hour US-brokered Christmas truce ended on 25 December, killing one person and injuring 13. The truce brought a marked drop in large attacks, though each side accused the other of thousands of violations. Russia refused Ukraine's request to extend it to 8 January. Two more 48-hour pauses are planned from 30 December and 5 January. Talks on a permanent peace have made little progress.",
+      "why": "Short truces have not yet led to a lasting ceasefire, and strikes on energy plants continue.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      },
+      "cards": []
+    },
+    {
+      "id": "br-2026-12-26-iraq-kataib-hezbollah",
+      "date": "2026-12-26",
+      "tag": "Middle East",
+      "unit": "D2",
+      "title": "Iraq tightens Baghdad security after threats from Kataib Hezbollah",
+      "body": "The Iran-backed armed group Kataib Hezbollah told people to stay away from the US Embassy in Baghdad and threatened businesses linked to Prime Minister Ali al-Zaidi, who has been trying to bring armed factions under state control. Iraq's interior minister ordered security forces across the capital to confront any violation. The group also claimed a drone attack on a US base in Kuwait; this is unconfirmed.",
+      "why": "Iran-backed groups in Iraq can widen the war, and Iraq's struggle to control them is a key test of state authority.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+      },
+      "cards": [
+        {
+          "front": "Who is Iraq's Prime Minister (December 2026)?",
+          "back": "Ali al-Zaidi."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-26-netanyahu-rally",
+      "date": "2026-12-26",
+      "tag": "Middle East",
+      "unit": "D3",
+      "title": "Netanyahu rallies supporters against Eisenkot's government",
+      "body": "Opposition leader Benjamin Netanyahu addressed a rally in Tel Aviv by video, telling supporters 'we will keep fighting' while urging them not to use violence or chant 'Death to Arabs'. Police said 31 officers were injured and 29 people arrested. Prime Minister Gadi Eisenkot's minority government took office on 10 December after a 58 to 50 Knesset vote, and he called the intimidation a direct threat to Israel's stability.",
+      "why": "Street pressure on a minority government could limit what it can change on Gaza and Iran.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+      },
+      "cards": []
+    },
     {
       "id": "br-2026-12-22-un-interim-chief",
       "date": "2026-12-22",
@@ -22,34 +88,6 @@
       ]
     },
     {
-      "id": "br-2026-12-22-iran-kuwait-patriot",
-      "date": "2026-12-22",
-      "tag": "Middle East",
-      "unit": "D2",
-      "title": "Iran says it fired missiles at US Patriot site in Kuwait",
-      "body": "Iran's Revolutionary Guard said it fired missiles at a US Patriot air-defence site at Ali Al Salem Air Base in Kuwait, in response to what it called a failed US attack near Jask in southern Iran. Kuwait said its air defences intercepted missiles and drones and reported no damage or casualties. It is the fourth attack on Kuwait since mid-November. Iran's claim of a hit is unverified. Iran also closed government offices to save energy amid fuel shortages.",
-      "why": "Strikes on Gulf states that host US forces risk widening the war around Hormuz.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-22-eisenkot-trump-gaza",
-      "date": "2026-12-22",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Eisenkot meets Trump as Israeli strikes on Gaza continue",
-      "body": "Israeli Prime Minister Gadi Eisenkot was due to meet President Trump at Mar-a-Lago, Florida, on 22 December, with Hamas, Iran's enriched uranium and US military aid reportedly on the agenda. Gaza's Health Ministry said at least nine people were killed in the previous 24 hours and 1,817 since the October 2025 ceasefire began. Israeli media reported Eisenkot said Israel would not stop targeted strikes in Gaza.",
-      "why": "The new Israeli government's first moves show whether policy on Gaza and Iran will change.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
-      },
-      "cards": []
-    },
-    {
       "id": "br-2026-12-22-drc-sange",
       "date": "2026-12-22",
       "tag": "Africa",
@@ -65,44 +103,6 @@
         {
           "front": "Which former DR Congo president leads the rebel FRN (formed October 2026)?",
           "back": "Joseph Kabila. The movement includes the M23."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-16-mahamid-expulsion",
-      "date": "2026-12-16",
-      "tag": "Africa",
-      "unit": "C1",
-      "title": "Nearly 13,000 arrive in Yobe after Niger expels Mahamid Arabs",
-      "body": "Niger's military government ordered its Mahamid Arab minority to leave by the end of the year, accusing them of supporting jihadists. Yobe State's Deputy Governor said nearly 13,000 people from Niger had arrived by 14 December, most in Geidam near the border. Human Rights Watch said the expulsion breaks Niger's human rights obligations. An analyst warned that criminal groups could exploit gaps in border monitoring.",
-      "why": "Mass movement across the Niger border tests Nigeria's border security and its relations with the AES states.",
-      "source": {
-        "name": "AP (via WSOC-TV)",
-        "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
-      },
-      "cards": [
-        {
-          "front": "Which Nigerian state received people expelled from Niger in December 2026?",
-          "back": "Yobe State, mostly in Geidam LGA near the border."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-14-acled-index",
-      "date": "2026-12-14",
-      "tag": "Nigeria",
-      "unit": "F1",
-      "title": "ACLED ranks Nigeria second on its 2026 Conflict Index",
-      "body": "The Armed Conflict Location and Event Data project (ACLED) ranked Nigeria second of 156 countries on its 2026 Conflict Index, behind Ukraine, its highest position yet. From December 2025 to November 2026 it recorded 7,637 violent events in Nigeria, up 10.6 percent, and 15,402 conflict deaths, down 3.2 percent. About 45 percent of Nigerians live within 5 km of a violent incident. ACLED counted 14 active armed groups, including Boko Haram, ISWAP, JNIM and Lakurawa.",
-      "why": "International rankings shape how the world sees Nigeria's security, and the figures are useful in essays and interviews.",
-      "source": {
-        "name": "Premium Times",
-        "url": "https://www.premiumtimesng.com/news/headlines/932355-nigeria-ranks-as-worlds-second-deadliest-country-as-jihadist-violence-banditry-persist-report.html"
-      },
-      "cards": [
-        {
-          "front": "Where did Nigeria rank on ACLED's 2026 Conflict Index?",
-          "back": "Second of 156 countries, behind Ukraine."
         }
       ]
     }

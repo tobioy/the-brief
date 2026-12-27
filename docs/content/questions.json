@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "questions": [
     {
       "id": "qA1-01",
@@ -2691,6 +2691,58 @@
       ],
       "a": 2,
       "x": "The IRGC says it is targeting ship-to-ship oil transfers."
+    },
+    {
+      "id": "qG1-11",
+      "unit": "G1",
+      "q": "Which country is Catherine Pollard, recommended as interim UN Secretary-General, from?",
+      "o": [
+        "Jamaica",
+        "Guyana",
+        "Ghana",
+        "Barbados"
+      ],
+      "a": 1,
+      "x": "She would be the first woman to lead the UN if the General Assembly approves her."
+    },
+    {
+      "id": "qD4-07",
+      "unit": "D4",
+      "q": "Which former president leads the Congolese rebel FRN?",
+      "o": [
+        "Felix Tshisekedi",
+        "Joseph Kabila",
+        "Laurent-Desire Kabila",
+        "Mobutu Sese Seko"
+      ],
+      "a": 1,
+      "x": "The FRN, formed in October 2026, includes the M23."
+    },
+    {
+      "id": "qD2-25",
+      "unit": "D2",
+      "q": "Kataib Hezbollah, which threatened the US Embassy in December 2026, operates mainly in which country?",
+      "o": [
+        "Lebanon",
+        "Syria",
+        "Iraq",
+        "Yemen"
+      ],
+      "a": 2,
+      "x": "It is an Iran-backed group in Iraq. Hezbollah in Lebanon is a separate organisation."
+    },
+    {
+      "id": "qE1-15",
+      "unit": "E1",
+      "q": "In which state did a stampede at Government House kill at least 20 women on 26 December 2026?",
+      "o": [
+        "Kano",
+        "Bauchi",
+        "Cross River",
+        "Borno"
+      ],
+      "a": 1,
+      "x": "A day earlier, 19 people died in a stampede in Calabar, Cross River State."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cards": [
     {
       "id": "A1-01",
@@ -1278,6 +1278,30 @@
       "unit": "D2",
       "front": "Roughly how far below pre-war levels was Hormuz traffic in mid-December 2026?",
       "back": "About 80 percent below (UKMTO verified 174 transits in a week)."
+    },
+    {
+      "id": "G1-12",
+      "unit": "G1",
+      "front": "Who is UN Secretary-General until 31 December 2026?",
+      "back": "Antonio Guterres of Portugal. Catherine Pollard was recommended as interim chief from 1 January 2027."
+    },
+    {
+      "id": "D4-06",
+      "unit": "D4",
+      "front": "What is the FRN in DR Congo?",
+      "back": "The Front for the Refoundation of the Nation, a rebel movement led by Joseph Kabila that includes M23 (formed October 2026)."
+    },
+    {
+      "id": "D3-15",
+      "unit": "D3",
+      "front": "What was the Knesset vote that installed Eisenkot's government?",
+      "back": "58 to 50, on 10 December 2026."
+    },
+    {
+      "id": "D2-24",
+      "unit": "D2",
+      "front": "What is Kataib Hezbollah?",
+      "back": "An Iran-backed armed group in Iraq that has attacked US forces."
     }
   ]
 }
