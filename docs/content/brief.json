@@ -1,7 +1,78 @@
 {
-  "updated": "2026-12-27",
-  "week": "Week of 21 December 2026",
+  "updated": "2026-12-30",
+  "week": "Week of 28 December 2026",
   "stories": [
+    {
+      "id": "br-2026-12-29-us-strikes-cuba",
+      "date": "2026-12-29",
+      "tag": "World",
+      "unit": "G1",
+      "title": "US strikes military sites in Cuba; neighbours urge restraint",
+      "body": "The United States struck military facilities and drones in Havana on 28 December, after President Trump had long threatened Cuba's communist government. Casualty figures were not reported. The foreign ministers of Brazil, Canada and Mexico issued a joint statement calling for restraint, de-escalation and an end to further military action, and Canada offered to help with dialogue. China also condemned the strikes.",
+      "why": "Use of force against a sovereign state raises questions of international law that Nigeria's non-alignment and foreign policy have to weigh.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba"
+      },
+      "cards": [
+        {
+          "front": "Which three countries jointly called for restraint after US strikes on Cuba in December 2026?",
+          "back": "Brazil, Canada and Mexico."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-29-sudan-ethiopia",
+      "date": "2026-12-29",
+      "tag": "Africa",
+      "unit": "D4",
+      "title": "Sudan calls Ethiopia an 'aggressor' as border fighting displaces thousands",
+      "body": "Fighting between Sudan's army and the RSF near Gallabat in Gadarif state, on the Ethiopian border, forced the border crossing to close and displaced about 3,550 people in two days, according to the IOM. Sudan's Security and Defence Council declared Ethiopia an 'aggressor state', accusing it of backing the RSF, and asked the UN and African Union to act. Ethiopia denies the attack came from its territory. The UN Secretary-General and the AU warned of wider instability in the Horn of Africa.",
+      "why": "A Sudan–Ethiopia rift could spread the war across the Horn of Africa, testing the African Union.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+      },
+      "cards": [
+        {
+          "front": "Which country did Sudan declare an 'aggressor state' in December 2026?",
+          "back": "Ethiopia, which Sudan accuses of backing the RSF. Ethiopia denies it."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-29-dhq-weekly-ops",
+      "date": "2026-12-29",
+      "tag": "Nigeria",
+      "unit": "F1",
+      "title": "Military says troops killed 19 terrorists and freed 80 hostages over Christmas week",
+      "body": "Defence Headquarters said joint operations over the festive week killed at least 19 terrorists and rescued 80 kidnap victims, most of them (69) in Borno State and the rest in Kaduna and Katsina. It said 12 suspected collaborators, gunrunners and 'tax collectors' for armed groups were arrested, and 16 fighters and family members surrendered in Borno. The statement was signed by Major General Michael Onoja, Director of Defence Media Operations. The figures are the military's own and were not independently verified.",
+      "why": "Weekly DHQ briefings are the main official source on counter-terrorism operations, so it helps to know who issues them and how to read them.",
+      "source": {
+        "name": "Channels TV",
+        "url": "https://www.channelstv.com/2026/12/29/troops-kill-19-terrorists-rescue-80-kidnap-victims-nationwide/"
+      },
+      "cards": [
+        {
+          "front": "Who is the Director of Defence Media Operations at Defence Headquarters (December 2026)?",
+          "back": "Major General Michael Onoja."
+        }
+      ]
+    },
+    {
+      "id": "br-2026-12-28-ukraine-civilian-toll",
+      "date": "2026-12-28",
+      "tag": "Europe",
+      "unit": "D1",
+      "title": "UN: more than 3,300 Ukrainian civilians killed in 2026",
+      "body": "The UN counts more than 3,300 Ukrainian civilians killed by Russian missiles, drones and glide bombs in 2026, 61 percent more than in 2025, and nearly 18,000 since 2022. Russia has also stepped up strikes on factories, warehouses, bridges and ports such as Odesa, hurting Ukraine's economy. Russian forces gained fewer than 1,000 square kilometres in 2026 and hold just under 20 percent of Ukraine.",
+      "why": "Rising civilian deaths and attacks on the economy show the war is far from over despite holiday truces.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy"
+      },
+      "cards": []
+    },
     {
       "id": "br-2026-12-26-stampedes",
       "date": "2026-12-26",
@@ -22,20 +93,6 @@
       ]
     },
     {
-      "id": "br-2026-12-26-kyiv-after-truce",
-      "date": "2026-12-26",
-      "tag": "Europe",
-      "unit": "D1",
-      "title": "Russian missiles hit Kyiv as Christmas truce ends",
-      "body": "Russian ballistic missiles struck Kyiv about an hour after a 48-hour US-brokered Christmas truce ended on 25 December, killing one person and injuring 13. The truce brought a marked drop in large attacks, though each side accused the other of thousands of violations. Russia refused Ukraine's request to extend it to 8 January. Two more 48-hour pauses are planned from 30 December and 5 January. Talks on a permanent peace have made little progress.",
-      "why": "Short truces have not yet led to a lasting ceasefire, and strikes on energy plants continue.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-      },
-      "cards": []
-    },
-    {
       "id": "br-2026-12-26-iraq-kataib-hezbollah",
       "date": "2026-12-26",
       "tag": "Middle East",
@@ -51,58 +108,6 @@
         {
           "front": "Who is Iraq's Prime Minister (December 2026)?",
           "back": "Ali al-Zaidi."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-26-netanyahu-rally",
-      "date": "2026-12-26",
-      "tag": "Middle East",
-      "unit": "D3",
-      "title": "Netanyahu rallies supporters against Eisenkot's government",
-      "body": "Opposition leader Benjamin Netanyahu addressed a rally in Tel Aviv by video, telling supporters 'we will keep fighting' while urging them not to use violence or chant 'Death to Arabs'. Police said 31 officers were injured and 29 people arrested. Prime Minister Gadi Eisenkot's minority government took office on 10 December after a 58 to 50 Knesset vote, and he called the intimidation a direct threat to Israel's stability.",
-      "why": "Street pressure on a minority government could limit what it can change on Gaza and Iran.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
-      },
-      "cards": []
-    },
-    {
-      "id": "br-2026-12-22-un-interim-chief",
-      "date": "2026-12-22",
-      "tag": "World",
-      "unit": "G1",
-      "title": "UN Security Council picks Catherine Pollard as interim Secretary-General",
-      "body": "The UN Security Council unanimously recommended Catherine Pollard, a Guyanese UN official, as interim Secretary-General from 1 January to 28 February 2027, after failing 11 times to agree on a permanent successor to Antonio Guterres. Guterres leaves office on 31 December. The 193-member General Assembly must still approve her. If it does, she will be the first woman to lead the UN. She cannot be chosen for the permanent post.",
-      "why": "Who leads the UN matters for Nigeria's diplomacy, peacekeeping and its push for UN Security Council reform.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-      },
-      "cards": [
-        {
-          "front": "Who was recommended as interim UN Secretary-General from 1 January 2027?",
-          "back": "Catherine Pollard of Guyana, pending General Assembly approval."
-        }
-      ]
-    },
-    {
-      "id": "br-2026-12-22-drc-sange",
-      "date": "2026-12-22",
-      "tag": "Africa",
-      "unit": "D4",
-      "title": "Kabila-led rebels reportedly seize town near Uvira in eastern DR Congo",
-      "body": "Local sources said fighters of the Front for the Refoundation of the Nation (FRN), a rebel movement led by former President Joseph Kabila that includes M23, took Sange, about 35 km north of Uvira in South Kivu. The provincial government denied it, and the claim is unconfirmed. Congo's army accuses Rwanda of sending troops and drones into South Kivu, which Rwanda denies. The UN says at least 156,000 people have fled in Uvira territory since 20 November.",
-      "why": "Eastern Congo's war shows how foreign-backed rebels can undermine peace deals, a lesson for regional security.",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
-      },
-      "cards": [
-        {
-          "front": "Which former DR Congo president leads the rebel FRN (formed October 2026)?",
-          "back": "Joseph Kabila. The movement includes the M23."
         }
       ]
     }
